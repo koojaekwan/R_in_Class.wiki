@@ -1,0 +1,1 @@
+[multiple line in table](https://stackoverflow.com/questions/19950648/how-to-write-lists-inside-a-markdown-table)
